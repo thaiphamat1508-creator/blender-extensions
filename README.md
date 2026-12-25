@@ -19,6 +19,7 @@ Kho extension Blender. Cài một lần, Blender tự báo khi có bản mới.
 | Addon | Blender | Công dụng |
 |---|---|---|
 | GeoNode Sidebar | 5.2+ | Hiện thông số modifier Geometry Nodes trong thanh bên (phím N), có nút ghim object |
+| Viewer Vectors | 5.2+ | Hiện vector của node Viewer thành mũi tên trong viewport và ngay trên node |
 
 ## Ra bản mới
 

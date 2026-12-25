@@ -18,15 +18,14 @@ Kho extension Blender. Cài một lần, Blender tự báo khi có bản mới.
 
 | Addon | Blender | Công dụng |
 |---|---|---|
-| GeoNode Sidebar | 5.2+ | Hiện thông số modifier Geometry Nodes trong thanh bên (phím N), có nút ghim object |
-| Viewer Vectors | 5.2+ | Hiện vector của node Viewer thành mũi tên trong viewport và ngay trên node |
+| GeoNode Toolkit | 5.2+ | Thông số modifier Geometry Nodes trong thanh bên (phím N) có nút ghim, và vector của node Viewer hiện thành mũi tên |
 
 ## Ra bản mới
 
 Tăng `version` trong `blender_manifest.toml` của addon, rồi chạy:
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File update.ps1 -Source ..\GeoNodeSidebar
+powershell -ExecutionPolicy Bypass -File update.ps1 -Source ..\GeoNodeToolkit
 git add -A
 git commit -m "Update extensions"
 git push

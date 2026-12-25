@@ -1,5 +1,5 @@
 # Build an add-on into docs\ and regenerate the repository listing.
-# Usage: powershell -ExecutionPolicy Bypass -File update.ps1 -Source ..\GeoNodeSidebar
+# Usage: powershell -ExecutionPolicy Bypass -File update.ps1 -Source ..\GeoNodeToolkit
 param(
     [Parameter(Mandatory = $true)][string]$Source,
     [string]$Blender = "C:\Program Files\Blender Foundation\Blender 5.3\blender.exe"
